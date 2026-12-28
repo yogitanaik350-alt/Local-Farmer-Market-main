@@ -1,2 +1,2 @@
-# Local-Farmer-Market-main
-Local-Farmer-Market-main
+# Local-Farmer-Market
+Local farmer market and information system
